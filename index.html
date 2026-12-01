@@ -49,6 +49,7 @@ nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
 .dark{background:var(--navy);color:var(--sand)}
 .light{background:var(--sand2)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:28px}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
 .card{display:flex;flex-direction:column;background:var(--sand2);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .pw{display:block;line-height:0}
 .ph{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--line)}
