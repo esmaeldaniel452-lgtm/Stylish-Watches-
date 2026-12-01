@@ -49,7 +49,15 @@ nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
 .dark{background:var(--navy);color:var(--sand)}
 .light{background:var(--sand2)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:28px}
-@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+@media(max-width:600px){
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card .cb{gap:5px;padding:12px 10px 14px}
+.card .nm{font-size:18px;line-height:1.2;overflow-wrap:anywhere}
+.card .pr{font-size:17px;line-height:1.35}
+.card .old{margin-left:4px;font-size:13px}
+.card .acts{gap:8px;padding-top:12px}
+.card .acts .btn{min-height:42px;padding:8px 6px;font-size:14px;line-height:1.2;text-align:center;white-space:normal}
+}
 .card{display:flex;flex-direction:column;background:var(--sand2);border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .pw{display:block;line-height:0}
 .ph{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--line)}
