@@ -9,6 +9,6 @@ mountblanc-dourado-preto.jpeg | Mountblanc dourado e preto | 25000
 mountblanc-preto.jpeg | Mountblanc preto | 25000
 mountblanc-castanho.jpeg | Mountblanc Castanho | 25000
 mountblanc-castanho-dourado.jpeg | Mountblanc Castanho e dourado | 25000
-Clavin-Klein-Preto-Cinza | Calvin Klein | 30.000
+Clavin-Klein-Preto-Cinza.jpeg | Calvin Klein | 30.000
 
 
